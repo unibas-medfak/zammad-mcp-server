@@ -42,13 +42,13 @@ classifiers = [
     "Topic :: Communications",
 ]
 dependencies = [
-    "fastmcp>=4.2.6,<5",
+    "fastmcp>=4.2.10,<5",
     "pydantic>=2.14.4",
     "httpx>=0.29.0",
     "zammad-py>=0.2.0",
     "python-dotenv>=1.0.0",
     "structlog>=24.1.0",
-    "cachetools>=8.0.3",
+    "cachetools>=8.0.5",
     "anyio>=4.0.0",
 ]
 
@@ -58,8 +58,8 @@ dev = [
     "pytest-asyncio>=0.23.0",
     "pytest-cov>=5.0.0",
     "respx>=0.21.0",
-    "mypy>=1.9.0",
-    "ruff>=0.17.6",
+    "mypy>=2.5.0",
+    "ruff>=0.17.8",
     "pre-commit>=3.7.0",
 ]
 
